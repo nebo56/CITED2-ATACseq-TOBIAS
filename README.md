@@ -1,5 +1,7 @@
 # CITED2-ATACseq-TOBIAS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24596510.svg)](https://doi.org/10.5281/zenodo.24596510)
+
 **Differential transcription factor footprinting of Cited2 vs GFP
 ATAC-seq at promoter/TSS regions, using
 [TOBIAS](https://github.com/loosolab/TOBIAS) and JASPAR 2020 motifs.**
@@ -111,8 +113,14 @@ bigWigs, the genome FASTA and the JASPAR PFMs are not committed. See
 
 ## Citation
 
-If you use this pipeline, please cite the paper above, plus TOBIAS and
-JASPAR:
+If you use this pipeline, please cite the paper above and the archived
+code:
+
+> Haberman N. **CITED2-ATACseq-TOBIAS** (v1.0.0). Zenodo (2026).
+> doi:[10.5281/zenodo.24596510](https://doi.org/10.5281/zenodo.24596510)
+> (all versions; v1.0.0 is doi:10.5281/zenodo.24596511)
+
+plus TOBIAS and JASPAR:
 
 > Bentsen M, Goymann P, Schultheis H, et al. **ATAC-seq footprinting
 > unravels kinetics of transcription factor binding during zygotic

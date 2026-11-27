@@ -8,6 +8,16 @@ authors:
   - family-names: Haberman
     given-names: Nejc
     affiliation: Imperial College London
+version: 1.0.0
+date-released: 2026-11-27
+doi: 10.5281/zenodo.24596510
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24596510
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24596511
+    description: Version 1.0.0
 repository-code: 'https://github.com/nebo56/CITED2-ATACseq-TOBIAS'
 abstract: >-
   Differential transcription factor footprinting pipeline (TOBIAS,
